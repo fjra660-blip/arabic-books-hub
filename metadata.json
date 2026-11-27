@@ -1,0 +1,6 @@
+{
+  "name": "مُوجز - محلل ومُنسّق النصوص العربية",
+  "description": "واجهة ويب أولية باللغة العربية RTL لتحليل النصوص العربية وتنظيفها وحساب الكلمات ووقت القراءة بدقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
